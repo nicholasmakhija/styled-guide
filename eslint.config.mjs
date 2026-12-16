@@ -27,6 +27,7 @@ const commonRules = {
   'eol-last': ['error', 'always'],
 
   '@stylistic/arrow-parens': ['error', 'always'],
+  '@stylistic/arrow-spacing': ['error'],
   '@stylistic/brace-style': 'off',
   '@stylistic/comma-dangle': ['error', 'never'],
   '@stylistic/indent': ['error', 2, {
